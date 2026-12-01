@@ -1,9 +1,9 @@
 class Minfwm < Formula
   desc "Infinite 2D window canvas for macOS"
   homepage "https://github.com/snusxd/minfwm"
-  url "https://github.com/snusxd/minfwm/archive/refs/tags/v1.5.tar.gz"
-  version "1.5"
-  sha256 "ebeab5f5ef38e0ddc660ad77cca886a22116b4c6bc56d3f1f2d201d22d03b2d9"
+  url "https://github.com/snusxd/minfwm/archive/refs/tags/v1.6.tar.gz"
+  version "1.6"
+  sha256 "57639b6f33a83f48c6959839aa5439b3a1a5731951ea3fde9a3cbe451b2f216d"
   license :cannot_represent # Upstream has not published a license.
 
   livecheck do
